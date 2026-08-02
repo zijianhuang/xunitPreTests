@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CollectionFixtures/CollectionFixtures.csproj" Id="a03b8469-6c55-4aae-ae19-b3653db6c1d0" />
+  <Project Path="TestProject1/TestProject1.csproj" />
+  <Project Path="TestProject2/TestProject2.csproj" />
+</Solution>
